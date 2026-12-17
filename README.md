@@ -1,6 +1,6 @@
 # lausouza
 Quem eu sou?
-Olá! Sou estudante de Programação de Sistemas e estou cursando o 3º ano do Ensino Médio. Tenho interesse pela área de tecnologia e desenvolvimento web, e busco constantemente aprimorar meus conhecimentos e desenvolver novas habilidades.
+Olá! Sou estudante de Programação de Sistemas, Tenho interesse pela área de tecnologia e desenvolvimento web, e busco constantemente aprimorar meus conhecimentos e desenvolver novas habilidades.
 
 Tenho conhecimentos em lógica de programação, tecnologia ágil, HTML, CSS e Portugol. Também tenho familiaridade com ferramentas como Visual Studio Code, Canva, Microsoft Word e PowerPoint, que contribuem para minha aprendizagem e para o desenvolvimento de projetos.
 
